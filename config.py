@@ -4,14 +4,14 @@
 # ============================================================
 
 # ── توکن ربات‌ها (از @BotFather بگیرید) ──────────────────────
-MEMBERSHIP_BOT_TOKEN = "YOUR_MEMBERSHIP_BOT_TOKEN"
-SIGNAL_BOT_TOKEN     = "YOUR_SIGNAL_BOT_TOKEN"
+MEMBERSHIP_BOT_TOKEN = "8418894531:AAGOeI649K1opzM4WVuzbMMnWuUNzaONgwU"
+SIGNAL_BOT_TOKEN     = "8954812615:AAEBH7teBUEkV4xRX2gjRVORvGxGXKjdpiw"
 
 # ── آیدی عددی ادمین‌ها (چند ادمین پشتیبانی می‌شه) ────────────
 # برای پیدا کردن آیدی خودتون به @userinfobot پیام بدید
 ADMIN_IDS = [
-    123456789,   # ادمین اول
-    987654321,   # ادمین دوم
+    209814196,   # ادمین اول
+    1884764845,   # ادمین دوم
 ]
 
 # ── مسیر دیتابیس ─────────────────────────────────────────────
